@@ -40,8 +40,20 @@ A Binary number is a number expressed in the binary numeral system or base-2 num
 ## Principle: 
 Because of its straightforward implementation in digital electronic circuitry using logic gates, the binary system is used internally by almost all modern computers and computer-based devices. Counting in binary is similar to counting in any other number system. Beginning with a single digit, counting proceeds through each symbol, in increasing order.
 
+# Arduino Watch
+![](https://content.instructables.com/ORIG/F4O/2HJS/JYSZEISR/F4O2HJSJYSZEISR.jpg?auto=webp&frame=1&width=933&height=1024&fit=bounds&md=25c9714d4d104c74a5650c8468bf58ff)
 
+One of the most important features that characterize the Smartwatch is the management of social networks and the respective notifications, these are some of the notifications that you receive our watch:
 
+    Notifications:
+        SMS
+        Messenger
+        Whatsapp
+        Inconing Call
+
+Thanks to that technology has been advancing, the area of the creation of the new sensors have evolved enough to the point of having any number of sensors on the market, allowing the Smartwatch to be able to measure some of the variables present in our body, Arduino Watch Sport 2.0 wanted to measure the sigueintes variables:
+
+    Heart rate and oxygen saturation
 
 
 
