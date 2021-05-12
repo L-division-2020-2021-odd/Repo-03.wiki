@@ -10,3 +10,17 @@ Word Clocks tell the time using a matrix of words or numbers and letters and hav
 
 Principle: The Word Clocks with the highest level of complexity use a 16x16 LED matrix giving a full 256 LEDs to control.
 
+# Unique Desk Weather Station Showpiece
+![Weather](https://content.instructables.com/ORIG/F7X/2T5F/K931N7KE/F7X2T5FK931N7KE.jpg?auto=webp&frame=1&width=1024&height=1024&fit=bounds&md=f1d98bdc78ffb5d1aa44225cbc14760d)
+## Working Principle :
+
+This weather station fetches data into ESP8266 from a Website named openwethermap.org and changes the RGB colours in the showpiece. The showpiece got many different colour combinations, they changes according to Time and Climate. For example if its raining outside at evening time then the colour of cloud becomes combination of red, orange, yellow and it shows that thunderstorm effect. Like this it has many different colour combinations.
+	A weather station for home use is an instrument that collects weather-related data through sensors that it is connected to. Each sensor collects a specific piece of information, such as a thermometer that gathers temperature data. The old analog stations that measure the humidity and temperature of a room is an example of cheap and simple design. At the other extreme are expensive and complicated digital stations that have a plethora of sensors connected to computers that are used to weather forecast.
+
+# Arduino Piano
+![Piano](https://content.instructables.com/ORIG/FI8/8CBY/I93FBRK5/FI88CBYI93FBRK5.jpg?auto=webp&frame=1&width=1024&height=1024&fit=bounds&md=1b3ab9c3ceb1ac3488bfd740e3bbc7fd)
+## Working Principle : 
+When  the connections as per the circuit diagram and upload the code to Arduino. Once the power to the circuit is turned on, Arduino is ready to accept the input from the buttons. Each button is associated with a PWM signal in the code. When a button is pushed, that particular PWM signal is generated through the Piezo Electric Buzzer. Now for the record and repeat mode, play a few tones using different buttons. With each button pressed, Arduino starts recording i.e. makes note of the sequence of the buttons, its on time and off time. Once you are done with the tone, you can push the Interrupt Button. As soon as the Arduino enters Interrupt Mode, all the previously pressed tones are played back through the Piezo Buzzer. During normal tone playback i.e. when the buttons are being pressed, the LED on pin 13 stays ON. During repeat mode, it stays OFF.
+
+
+
