@@ -10,19 +10,19 @@ Word Clocks tell the time using a matrix of words or numbers and letters and hav
 
 Principle: The Word Clocks with the highest level of complexity use a 16x16 LED matrix giving a full 256 LEDs to control.
 
-# Unique Desk Weather Station Showpiece
+#3. Unique Desk Weather Station Showpiece
 ![Weather](https://content.instructables.com/ORIG/F7X/2T5F/K931N7KE/F7X2T5FK931N7KE.jpg?auto=webp&frame=1&width=1024&height=1024&fit=bounds&md=f1d98bdc78ffb5d1aa44225cbc14760d)
 ## Working Principle :
 
 This weather station fetches data into ESP8266 from a Website named openwethermap.org and changes the RGB colours in the showpiece. The showpiece got many different colour combinations, they changes according to Time and Climate. For example if its raining outside at evening time then the colour of cloud becomes combination of red, orange, yellow and it shows that thunderstorm effect. Like this it has many different colour combinations.
 	A weather station for home use is an instrument that collects weather-related data through sensors that it is connected to. Each sensor collects a specific piece of information, such as a thermometer that gathers temperature data. The old analog stations that measure the humidity and temperature of a room is an example of cheap and simple design. At the other extreme are expensive and complicated digital stations that have a plethora of sensors connected to computers that are used to weather forecast.
 
-# Arduino Piano
+# 4.Arduino Piano
 ![Piano](https://content.instructables.com/ORIG/FI8/8CBY/I93FBRK5/FI88CBYI93FBRK5.jpg?auto=webp&frame=1&width=1024&height=1024&fit=bounds&md=1b3ab9c3ceb1ac3488bfd740e3bbc7fd)
 ## Working Principle : 
 When  the connections as per the circuit diagram and upload the code to Arduino. Once the power to the circuit is turned on, Arduino is ready to accept the input from the buttons. Each button is associated with a PWM signal in the code. When a button is pushed, that particular PWM signal is generated through the Piezo Electric Buzzer. Now for the record and repeat mode, play a few tones using different buttons. With each button pressed, Arduino starts recording i.e. makes note of the sequence of the buttons, its on time and off time. Once you are done with the tone, you can push the Interrupt Button. As soon as the Arduino enters Interrupt Mode, all the previously pressed tones are played back through the Piezo Buzzer. During normal tone playback i.e. when the buttons are being pressed, the LED on pin 13 stays ON. During repeat mode, it stays OFF.
 
-# LED Cube v2
+# 5.LED Cube v2
 ![LED](https://content.instructables.com/ORIG/FGB/IMBR/JTYN8N0O/FGBIMBRJTYN8N0O.png?auto=webp&frame=1&fit=bounds&md=176156d57088ccf9abd3a519626a90f6)
 ## Working principle :
 
@@ -30,7 +30,7 @@ An LED has two legs. One positive (the anode) and one negative (cathode). In ord
 The LED cube is made up of columns and layers. The cathode legs of every LED in a layer are soldered together. All the anode legs in one column are soldered together.
 Each of the 64 columns are connected to the controller board with a separate wire. Each column can be controlled individually. Each of the 8 layers also have a separate wire going to the controller board. 
 
-# Binary Clocks
+# 6.Binary Clocks
 ![](https://content.instructables.com/ORIG/FI1/OHSA/J0X5AT31/FI1OHSAJ0X5AT31.jpg?auto=webp&frame=1&width=1024&height=1024&fit=bounds&md=5e613491c60f8108c11731e397a07d70)
 
 A Binary number is a number expressed in the binary numeral system or base-2 numeral system which represents numeric values using two different symbols. A binary clock is a clock that displays the time of day in a binary format. This projects aproach is the same as binary-coded decimal clocks, where is used six columns of LEDs to represent zeros and ones. Each column represents a single decimal digit, a format known as binary-coded decimal (BCD).
@@ -40,7 +40,7 @@ A Binary number is a number expressed in the binary numeral system or base-2 num
 ## Principle: 
 Because of its straightforward implementation in digital electronic circuitry using logic gates, the binary system is used internally by almost all modern computers and computer-based devices. Counting in binary is similar to counting in any other number system. Beginning with a single digit, counting proceeds through each symbol, in increasing order.
 
-# Arduino Watch
+#7. Arduino Watch
 ![](https://content.instructables.com/ORIG/F4O/2HJS/JYSZEISR/F4O2HJSJYSZEISR.jpg?auto=webp&frame=1&width=933&height=1024&fit=bounds&md=25c9714d4d104c74a5650c8468bf58ff)
 
 One of the most important features that characterize the Smartwatch is the management of social networks and the respective notifications, these are some of the notifications that you receive our watch:
@@ -55,7 +55,7 @@ Thanks to that technology has been advancing, the area of the creation of the ne
 
     Heart rate and oxygen saturation
 
-# Arduino Air Bonsai Levitation
+# 8.Arduino Air Bonsai Levitation
 ![](https://content.instructables.com/ORIG/FUD/BFC8/JHKTXZOR/FUDBFC8JHKTXZOR.jpg?auto=webp&frame=1&width=800&height=1024&fit=bounds&md=5b3ec33583027cecc6b8775a17eb8482)
 ## A magnetic levitation consists of two parts, the base piece and floating piece.
 Base piece : This part is at the bottom, which consists of a magnet to create a round magnetic field and electromagnets to control that magnetic field.
@@ -65,20 +65,20 @@ The magnet on top is raised by the magnetic field of the bottom magnets because 
 To prevent the top magnet piece from turning upside down and falling, electromagnets will create magnetic fields to push or pull to balance it, thanks to hall sensors.
 Electromagnets are controlled in two X and Y axes, resulting in the upper magnet being kept balanced and floating.
 
-# RGB LED CUBE
+# 9.RGB LED CUBE
 ![](https://hackster.imgix.net/uploads/attachments/1145135/_WqskeceGZg.blob?auto=compress%2Cformat&w=900&h=675&fit=min)
 ## Working:
 
 Aside from the general direction of the project as defined by the description and goals, specific targets have been listed for the successful completion of the project. The primary intention of the project is to complete a 3D LED cube capable of displaying visual animations. This will be accomplished by designing a custom software suite to handle the input from the user and relay animation information to a custom PCB containing an FPGA and embedded processor
 
-# ARDUINO DECORATION
+# 10.ARDUINO DECORATION
 ![](https://duino4projects.com/wp-content/uploads/2019/09/Assembling-the-Circuits-300x247.jpg)
 ![](https://content.instructables.com/ORIG/F24/GIYT/JWB4C0TS/F24GIYTJWB4C0TS.jpg?auto=webp&frame=1&width=320&md=f81ea400602fef9fcf2d04b2691aacfb)
 
 ## Working
 The most important advantage with Arduino is the programs can be directly loaded to the device without requiring any hardware programmer to burn the program. This is done because of the presence of the 0.5KB of Bootloader which allows the program to be burned into the circuit. All we have to do is to download the Arduino software and writing the code.
 
-# ARDUINO ANIMATION
+#11. ARDUINO ANIMATION
 ![](https://content.instructables.com/ORIG/F7F/HZ3H/JCAUYGL7/F7FHZ3HJCAUYGL7.jpg?auto=webp&frame=1&width=1024&height=1024&fit=bounds&md=93b293578bfde2abfa330995d2bd006e)
 ![](https://hackster.imgix.net/uploads/attachments/577323/oled_spi_circuit-800x551_7j0NGXsVoO.jpg?auto=compress%2Cformat&w=1280&h=960&fit=max)
 
