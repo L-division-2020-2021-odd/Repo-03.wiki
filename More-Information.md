@@ -22,5 +22,26 @@ This weather station fetches data into ESP8266 from a Website named openwetherma
 ## Working Principle : 
 When  the connections as per the circuit diagram and upload the code to Arduino. Once the power to the circuit is turned on, Arduino is ready to accept the input from the buttons. Each button is associated with a PWM signal in the code. When a button is pushed, that particular PWM signal is generated through the Piezo Electric Buzzer. Now for the record and repeat mode, play a few tones using different buttons. With each button pressed, Arduino starts recording i.e. makes note of the sequence of the buttons, its on time and off time. Once you are done with the tone, you can push the Interrupt Button. As soon as the Arduino enters Interrupt Mode, all the previously pressed tones are played back through the Piezo Buzzer. During normal tone playback i.e. when the buttons are being pressed, the LED on pin 13 stays ON. During repeat mode, it stays OFF.
 
+# LED Cube v2
+![LED](https://content.instructables.com/ORIG/FGB/IMBR/JTYN8N0O/FGBIMBRJTYN8N0O.png?auto=webp&frame=1&fit=bounds&md=176156d57088ccf9abd3a519626a90f6)
+## Working principle :
+
+An LED has two legs. One positive (the anode) and one negative (cathode). In order to light up an LED, you have to run current from the positive to the negative leg. 
+The LED cube is made up of columns and layers. The cathode legs of every LED in a layer are soldered together. All the anode legs in one column are soldered together.
+Each of the 64 columns are connected to the controller board with a separate wire. Each column can be controlled individually. Each of the 8 layers also have a separate wire going to the controller board. 
+
+# Binary Clocks
+![](https://content.instructables.com/ORIG/FI1/OHSA/J0X5AT31/FI1OHSAJ0X5AT31.jpg?auto=webp&frame=1&width=1024&height=1024&fit=bounds&md=5e613491c60f8108c11731e397a07d70)
+
+A Binary number is a number expressed in the binary numeral system or base-2 numeral system which represents numeric values using two different symbols. A binary clock is a clock that displays the time of day in a binary format. This projects aproach is the same as binary-coded decimal clocks, where is used six columns of LEDs to represent zeros and ones. Each column represents a single decimal digit, a format known as binary-coded decimal (BCD).
+
+![](https://content.instructables.com/ORIG/FAK/S1OG/J0SEO7TY/FAKS1OGJ0SEO7TY.jpg?auto=webp&frame=1&width=700&fit=bounds&md=036e86c4ccb46a317d53786e987ecbe5)
+
+## Principle: 
+Because of its straightforward implementation in digital electronic circuitry using logic gates, the binary system is used internally by almost all modern computers and computer-based devices. Counting in binary is similar to counting in any other number system. Beginning with a single digit, counting proceeds through each symbol, in increasing order.
+
+
+
+
 
 
