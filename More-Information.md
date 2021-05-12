@@ -49,11 +49,39 @@ One of the most important features that characterize the Smartwatch is the manag
         SMS
         Messenger
         Whatsapp
-        Inconing Call
+        Incoming Call
 
-Thanks to that technology has been advancing, the area of the creation of the new sensors have evolved enough to the point of having any number of sensors on the market, allowing the Smartwatch to be able to measure some of the variables present in our body, Arduino Watch Sport 2.0 wanted to measure the sigueintes variables:
+Thanks to that technology has been advancing, the area of the creation of the new sensors have evolved enough to the point of having any number of sensors on the market, allowing the Smartwatch to be able to measure some of the variables present in our body, Arduino Watch Sport 2.0 wanted to measure the variables:
 
     Heart rate and oxygen saturation
 
+# Arduino Air Bonsai Levitation
+![](https://content.instructables.com/ORIG/FUD/BFC8/JHKTXZOR/FUDBFC8JHKTXZOR.jpg?auto=webp&frame=1&width=800&height=1024&fit=bounds&md=5b3ec33583027cecc6b8775a17eb8482)
+## A magnetic levitation consists of two parts, the base piece and floating piece.
+Base piece : This part is at the bottom, which consists of a magnet to create a round magnetic field and electromagnets to control that magnetic field.
+Floating piece : Include a magnet floating above the base piece, which can carry a small pot.
+## How it works?
+The magnet on top is raised by the magnetic field of the bottom magnets because they are the same poles. It however tends to turn over to fall down and attract in each other.
+To prevent the top magnet piece from turning upside down and falling, electromagnets will create magnetic fields to push or pull to balance it, thanks to hall sensors.
+Electromagnets are controlled in two X and Y axes, resulting in the upper magnet being kept balanced and floating.
 
+# RGB LED CUBE
+![](https://hackster.imgix.net/uploads/attachments/1145135/_WqskeceGZg.blob?auto=compress%2Cformat&w=900&h=675&fit=min)
+## Working:
+
+Aside from the general direction of the project as defined by the description and goals, specific targets have been listed for the successful completion of the project. The primary intention of the project is to complete a 3D LED cube capable of displaying visual animations. This will be accomplished by designing a custom software suite to handle the input from the user and relay animation information to a custom PCB containing an FPGA and embedded processor
+
+# ARDUINO DECORATION
+![](https://duino4projects.com/wp-content/uploads/2019/09/Assembling-the-Circuits-300x247.jpg)
+![](https://content.instructables.com/ORIG/F24/GIYT/JWB4C0TS/F24GIYTJWB4C0TS.jpg?auto=webp&frame=1&width=320&md=f81ea400602fef9fcf2d04b2691aacfb)
+
+## Working
+The most important advantage with Arduino is the programs can be directly loaded to the device without requiring any hardware programmer to burn the program. This is done because of the presence of the 0.5KB of Bootloader which allows the program to be burned into the circuit. All we have to do is to download the Arduino software and writing the code.
+
+# ARDUINO ANIMATION
+![](https://content.instructables.com/ORIG/F7F/HZ3H/JCAUYGL7/F7FHZ3HJCAUYGL7.jpg?auto=webp&frame=1&width=1024&height=1024&fit=bounds&md=93b293578bfde2abfa330995d2bd006e)
+![](https://hackster.imgix.net/uploads/attachments/577323/oled_spi_circuit-800x551_7j0NGXsVoO.jpg?auto=compress%2Cformat&w=1280&h=960&fit=max)
+
+## WORKING:
+The idea is that if you illuminate the plates from beneath you can see the engraving light up. If you loop the lights under the plates, you will see an animation. Much like a zoetrope. Only this one doesn't spin and the plates are placed directly behind each other. When you get closer to the animation, because of the ultrasonic sensor, the animation will play faster. When you are further away it will play slower.
 
